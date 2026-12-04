@@ -85,3 +85,21 @@ stateDiagram-v2
 | E7 Consistencia e IA | [consistencia.md](docs/design/consistencia.md), [bitacora-ia.md](docs/design/bitacora-ia.md) | — |
 
 Decisión nueva: [ADR-004: referencias entre módulos por identificador](docs/architecture/adr/004-referencias-por-id-entre-modulos.md).
+
+## Servidor MCP (Lab 11)
+El proyecto publica sus consultas de puntos y rutas como un servidor MCP (SDK oficial de Python, protocolo 2026-07-28, transporte stdio), que usan el agente del Lab 10 y los hosts compatibles. Decisión en [ADR-011](docs/architecture/adr/011-servidor-mcp.md).
+
+| Capacidad | Primitiva | ¿Escribe? |
+|---|---|---|
+| `puntos_usuario(vecino)` | Herramienta | No |
+| `estimar_puntos(distrito, peso_kg)` | Herramienta | No |
+| `rutas_del_dia(reciclador, fecha)` | Herramienta | No |
+| `registrar_solicitud(vecino, material, peso_kg, direccion)` | Herramienta | Sí, solo crea un archivo nuevo |
+| `ecorecicla://reglas/puntos`, `ecorecicla://estados-solicitud`, `ecorecicla://adr/{numero}` | Recursos | No |
+| `criterios_aceptacion`, `resumen_del_dia` | Prompts | No |
+
+**Probar:** `pip install "mcp>=2" pytest` y luego `python -m pytest -q` y `python agentes/mcp/cliente/explorar.py`.
+**Conectar a un host:** Claude Code lee `.mcp.json`; VS Code con Copilot lee `.vscode/mcp.json` (ver `agentes/mcp/config/LEEME.md`).
+Documentos: [catálogo](agentes/mcp/diseno/catalogo-mcp.md), [protocolo y costo de contexto](agentes/mcp/protocolo.md), [seguridad](agentes/mcp/seguridad.md), [uso en un host](agentes/mcp/uso-en-host.md).
+
+![Diagrama de secuencia](agentes/mcp/diagramas/secuencia_mcp.png)
