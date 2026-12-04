@@ -1,0 +1,25 @@
+{
+ "v1": {
+  "herramientas": 6,
+  "tokens_total": 1606,
+  "por_herramienta": {
+   "puntos_usuario": 296,
+   "regla_de_puntos": 150,
+   "estimar_puntos": 292,
+   "rutas_del_dia": 306,
+   "solicitudes_por_estado": 230,
+   "registrar_solicitud": 332
+  }
+ },
+ "final": {
+  "herramientas": 4,
+  "tokens_total": 885,
+  "por_herramienta": {
+   "puntos_usuario": 205,
+   "estimar_puntos": 211,
+   "rutas_del_dia": 226,
+   "registrar_solicitud": 243
+  }
+ },
+ "reduccion_pct": 44.9
+}

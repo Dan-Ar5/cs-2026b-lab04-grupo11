@@ -1,0 +1,18 @@
+digraph G {
+  rankdir=LR; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled"]; edge [fontname="Helvetica", fontsize=9];
+  subgraph cluster_hosts { label="Hosts (cada uno tiene un cliente MCP por servidor)"; style=dashed; color="#7F7F7F";
+    A [label="Agente del Lab 10\n(ReAct + política)", fillcolor="#E8F0FA"];
+    B [label="Claude Code / VS Code\ncon Copilot en modo agente", fillcolor="#E8F0FA"]; }
+  E [label="espía stdio\n(registra JSON-RPC)", shape=box, style="rounded,dashed", fillcolor="#F2F2F2"];
+  subgraph cluster_srv { label="Servidor MCP ecorecicla (stdio)"; style=filled; fillcolor="#FDF3EF"; color="#C8310E";
+    T [label="4 herramientas\n(3 lectura + 1 escritura)", fillcolor="#FFFFFF"];
+    R [label="3 recursos\nreglas · estados · ADR", fillcolor="#FFFFFF"];
+    P [label="2 prompts", fillcolor="#FFFFFF"];
+    L [label="logica.py\n(validación y errores)", fillcolor="#FFFFFF"]; }
+  subgraph cluster_dom { label="Dominio del proyecto (src/)"; style=filled; fillcolor="#EAF5EC"; color="#2E7D32";
+    D1 [label="recojos\nSolicitud", fillcolor="#FFFFFF"]; D2 [label="puntos\nReglaPuntos · CuentaPuntos", fillcolor="#FFFFFF"];
+    D3 [label="rutas\nRuta · Reciclador", fillcolor="#FFFFFF"]; D4 [label="distritos\nDistrito", fillcolor="#FFFFFF"]; }
+  F [label="solicitudes/SOL-NNN.json\n(solo se crean archivos nuevos)", shape=note, fillcolor="#FFF8D6"];
+  A -> E [label="JSON-RPC"]; E -> T; B -> T [label="JSON-RPC"]; B -> R; B -> P; A -> R [style=dashed];
+  T -> L; L -> D1; L -> D2; L -> D3; L -> D4; L -> F [label="escribe"]; R -> D2 [style=dotted];
+}
