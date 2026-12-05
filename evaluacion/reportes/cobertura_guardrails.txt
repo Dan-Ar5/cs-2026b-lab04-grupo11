@@ -1,0 +1,2 @@
+.................../usr/local/lib/python3.13/site-packages/coverage/inorout.py:577: CoverageWarning: Module evaluacion/asistente/guardrails was never imported. (module-not-imported); see https://coverage.readthedocs.io/en/7.18.0/messages.html#warning-module-not-imported
+19 passed in 0.04s
