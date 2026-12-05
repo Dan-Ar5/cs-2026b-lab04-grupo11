@@ -1,0 +1,22 @@
+digraph F {
+  graph [rankdir=TB, fontname="Arial", nodesep=0.3, ranksep=0.35, pad=0.2];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=11.5, margin="0.14,0.08"];
+  edge [fontname="Arial", fontsize=10, color="#444444"];
+  S [label="spec.md\nqué y por qué\n(criterios Gherkin)", fillcolor="#EEF2F8", color="#1A3A5C"];
+  PL [label="plan.md\ncómo\n(decisiones técnicas)", fillcolor="#EEF2F8", color="#1A3A5C"];
+  T [label="tasks.md\npasos pequeños\ny verificables", fillcolor="#EEF2F8", color="#1A3A5C"];
+  subgraph cluster_ciclo { label="Por cada tarea (TDD con IA)"; fontname="Arial"; fontsize=12; style=rounded; color="#C8310E";
+    R [label="1. Prueba\nen ROJO", fillcolor="#F4CCC3", color="#C8310E"];
+    C [label="2. Código\npropuesto por la IA", fillcolor="#FFF4E5", color="#C8310E"];
+    G [label="3. Compuertas\nde calidad", fillcolor="#EAF4EC", color="#1E7B34"];
+    H [label="4. Revisión\nhumana", fillcolor="#1A3A5C", fontcolor="white"];
+    {rank=same; R; C; G; H;}
+    R -> C -> G -> H;
+    G -> C [label=" falla", style=dashed, color="#C8310E", fontcolor="#C8310E", constraint=false];
+  }
+  PR [label="Pull Request\n+ CI en verde", shape=ellipse, fillcolor="#1E7B34", fontcolor="white"];
+  {rank=same; S; PL; T;}
+  S -> PL -> T; T -> R; H -> PR;
+  H -> T [label=" si la especificación estaba mal,\n se corrige y se regeneran las tareas", style=dotted, color="#7F7F7F", fontcolor="#7F7F7F", constraint=false];
+  {rank=same; PR; H;}
+}

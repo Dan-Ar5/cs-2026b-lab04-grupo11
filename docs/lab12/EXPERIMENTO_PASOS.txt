@@ -1,0 +1,2 @@
+Tarea A: crear tareas/contar_estados.py con la funcion contar_por_estado(solicitudes) que devuelve un diccionario {nombre_del_estado: cantidad}.
+Tarea B: crear tareas/validar_peso.py con la funcion validar_peso(peso_kg) que devuelve el peso como Decimal o lanza ValueError con un mensaje que contenga la palabra "peso".

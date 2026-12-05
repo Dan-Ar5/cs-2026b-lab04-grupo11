@@ -85,3 +85,11 @@ stateDiagram-v2
 | E7 Consistencia e IA | [consistencia.md](docs/design/consistencia.md), [bitacora-ia.md](docs/design/bitacora-ia.md) | — |
 
 Decisión nueva: [ADR-004: referencias entre módulos por identificador](docs/architecture/adr/004-referencias-por-id-entre-modulos.md).
+
+## Lab 12 · Desarrollo asistido por IA
+
+HU-02 (puntos del mes) se desarrolló con especificación en `specs/hu-02`, pruebas primero y compuertas de calidad.
+Una versión hecha con un prompt vago aprobó 2 de 8 compuertas; la versión final aprobó 8 de 8 (ver `trazas/`).
+Detalle en [docs/lab12](docs/lab12/README.md) y [ADR-012](docs/architecture/adr/012-uso-de-ia-en-desarrollo.md).
+
+Experimento de productividad: una tarea con IA tardó 0,5 min y otra sin IA 4,1 min (tareas distintas, una sola persona; ver [experimento.md](docs/lab12/experimento.md)).

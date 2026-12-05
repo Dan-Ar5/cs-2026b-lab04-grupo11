@@ -1,0 +1,11 @@
+
+Compuertas de calidad · borrador_ia.puntos_v1
+  [FALLA] Dependencias aprobadas       no aprobadas: pickle
+  [FALLA] Arquitectura (ADR-004)       importa recojos (ADR-004)
+  [FALLA] Pruebas (HU-02)              0 pasan, 9 fallan
+  [FALLA] Cobertura                    85 % (mínimo 85 %)
+  [FALLA] Ruff (estilo y errores)      3 hallazgo(s)
+  [FALLA] Bandit (seguridad)           B301 (MEDIUM), B307 (MEDIUM), B403 (LOW)
+  [PASA] Radon (complejidad)          máximo B (CC=6)
+  [PASA] Secretos y datos personales  0 posible(s) secreto(s), 0 posible(s) DNI
+  Resultado: 2/8 compuertas aprobadas

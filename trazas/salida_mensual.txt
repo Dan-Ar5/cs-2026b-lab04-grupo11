@@ -1,0 +1,11 @@
+
+Compuertas de calidad · puntos.mensual
+  [PASA] Dependencias aprobadas       4 importaciones aprobadas
+  [PASA] Arquitectura (ADR-004)       sin importaciones entre módulos (ADR-004)
+  [PASA] Pruebas (HU-02)              9 pasan, 0 fallan
+  [PASA] Cobertura                    100 % (mínimo 85 %)
+  [PASA] Ruff (estilo y errores)      0 hallazgo(s)
+  [PASA] Bandit (seguridad)           sin hallazgos
+  [PASA] Radon (complejidad)          máximo A (CC=4)
+  [PASA] Secretos y datos personales  0 posible(s) secreto(s), 0 posible(s) DNI
+  Resultado: 8/8 compuertas aprobadas

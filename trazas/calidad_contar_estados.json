@@ -1,0 +1,42 @@
+{
+ "Dependencias aprobadas": {
+  "ok": true,
+  "detalle": "1 importaciones aprobadas",
+  "valor": null
+ },
+ "Arquitectura (ADR-004)": {
+  "ok": true,
+  "detalle": "sin importaciones entre módulos (ADR-004)",
+  "valor": null
+ },
+ "Pruebas (HU-02)": {
+  "ok": true,
+  "detalle": "5 pasan, 0 fallan",
+  "valor": 5
+ },
+ "Cobertura": {
+  "ok": true,
+  "detalle": "100 % (mínimo 85 %)",
+  "valor": 100.0
+ },
+ "Ruff (estilo y errores)": {
+  "ok": true,
+  "detalle": "0 hallazgo(s)",
+  "valor": 0
+ },
+ "Bandit (seguridad)": {
+  "ok": true,
+  "detalle": "sin hallazgos",
+  "valor": 0
+ },
+ "Radon (complejidad)": {
+  "ok": true,
+  "detalle": "máximo A (CC=2)",
+  "valor": 2
+ },
+ "Secretos y datos personales": {
+  "ok": true,
+  "detalle": "0 posible(s) secreto(s), 0 posible(s) DNI",
+  "valor": null
+ }
+}
