@@ -1,0 +1,23 @@
+{
+ "mensajes": 16,
+ "errores": 1,
+ "latencia_ms": {
+  "server/discover": [
+   565.5
+  ],
+  "tools/list": [
+   1.2
+  ],
+  "resources/read": [
+   1.8
+  ],
+  "tools/call": [
+   1.7,
+   1.0,
+   1.6,
+   2.6,
+   1.6
+  ]
+ },
+ "bytes": 10029
+}

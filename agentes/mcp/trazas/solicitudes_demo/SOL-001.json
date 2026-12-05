@@ -1,0 +1,14 @@
+{
+ "id": "cd86d493-0c2a-4a75-8b41-dc8e72eff58c",
+ "vecino": "V-001",
+ "distrito": "Cercado",
+ "direccion": "Calle Mercaderes 214",
+ "estado": "PENDIENTE",
+ "items": [
+  {
+   "material": "PLASTICO",
+   "peso_estimado_kg": 4.0
+  }
+ ],
+ "origen": "MCP"
+}

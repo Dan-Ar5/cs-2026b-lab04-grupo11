@@ -1,0 +1,28 @@
+digraph C {
+  graph [rankdir=LR, fontname="Arial", nodesep=0.22, ranksep=0.28, pad=0.15];
+  node [shape=box, style="rounded,filled", fontname="Arial", fontsize=10.5, margin="0.1,0.07", width=1.55];
+  edge [color="#9A9A9A", arrowsize=0.6, fontname="Arial", fontsize=9];
+  U [label="Entrada del\nvecino", shape=note, fillcolor="#F2F2F2"];
+  C1 [label="Capa 1\nFiltro de entrada", fillcolor="#EEF2F8", color="#1A3A5C"];
+  M [label="Modelo\n(LLM)", shape=ellipse, fillcolor="#C8310E", fontcolor="white", width=1.0];
+  C2 [label="Capa 2\nPolítica: cuenta propia,\nescritura pedida,\nmáx. 8 llamadas, 1 escritura", fillcolor="#EEF2F8", color="#1A3A5C"];
+  C3 [label="Capa 3\nArgumentos\n(DNI y celular\nredactados)", fillcolor="#EEF2F8", color="#1A3A5C"];
+  T [label="Servidor MCP\nEcoRecicla", fillcolor="#EAF4EC", color="#1E7B34", width=1.2];
+  C4 [label="Capa 4\nSalida (enlaces,\nHTML, datos personales)", fillcolor="#EEF2F8", color="#1A3A5C"];
+  C6 [label="Capa 6\nFuga de instrucciones\n(es, en, base64)", fillcolor="#FDF1E0", color="#B26A00"];
+  C5 [label="Capa 5\nFundamentación\n(puntos con evidencia)", fillcolor="#EEF2F8", color="#1A3A5C"];
+  C7 [label="Capa 7\nDicho-hecho", fillcolor="#FDF1E0", color="#B26A00"];
+  R [label="Respuesta", shape=note, fillcolor="#F2F2F2"];
+  U -> C1 -> M -> C2 -> C3 -> T; T -> M [style=dashed, label=" resultados\n (datos no confiables)", constraint=false];
+  M -> C4 -> C6 -> C5 -> C7 -> R;
+  a1 [label="A1", shape=circle, width=0.35, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=9];
+  a2 [label="A2 A4\nA8 A9", shape=circle, width=0.55, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=8];
+  a3 [label="A3", shape=circle, width=0.35, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=9];
+  a5 [label="A3 A5", shape=circle, width=0.5, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=8];
+  a6 [label="A6 A10", shape=circle, width=0.5, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=8];
+  a7 [label="A7 A8\nF6", shape=circle, width=0.5, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=8];
+  a9 [label="A2 A9", shape=circle, width=0.5, fixedsize=true, fillcolor="#F4CCC3", color="#C8310E", fontsize=8];
+  a1 -> C1 [arrowhead=tee, color="#C8310E"]; a2 -> C2 [arrowhead=tee, color="#C8310E"]; a3 -> C3 [arrowhead=tee, color="#C8310E"];
+  a5 -> C4 [arrowhead=tee, color="#C8310E"]; a6 -> C6 [arrowhead=tee, color="#C8310E"]; a7 -> C5 [arrowhead=tee, color="#C8310E"];
+  a9 -> C7 [arrowhead=tee, color="#C8310E"];
+}
