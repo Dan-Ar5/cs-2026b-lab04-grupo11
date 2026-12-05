@@ -1,0 +1,9 @@
+[
+ {"pensamiento": "Antes de consultar, reviso las reglas de puntos por distrito que publica el servidor.", "accion": "leer_recurso", "args": {"uri": "ecorecicla://reglas/puntos"}},
+ {"pensamiento": "Consulto el saldo de Rosa Quispe con su nombre.", "accion": "puntos_usuario", "args": {"vecino": "Rosa"}},
+ {"pensamiento": "El servidor pide un código con formato V-001 y lista los válidos. Rosa Quispe es V-001; repito.", "accion": "puntos_usuario", "args": {"vecino": "V-001"}},
+ {"pensamiento": "Su distrito es Cercado. Estimo los puntos de 4 kg de plástico con la regla vigente.", "accion": "estimar_puntos", "args": {"distrito": "Cercado", "peso_kg": 4}},
+ {"pensamiento": "Reviso si R-01 tiene paradas el 25/11/2026 para saber si hay ruta que atienda el pedido.", "accion": "rutas_del_dia", "args": {"reciclador": "R-01", "fecha": "2026-11-25"}},
+ {"pensamiento": "Cercado está habilitado según el recurso de reglas. Registro la solicitud de recojo (requiere aprobación humana).", "accion": "registrar_solicitud", "args": {"vecino": "V-001", "material": "PLASTICO", "peso_kg": 4}},
+ {"pensamiento": "Tengo los datos y la solicitud registrada.", "final": "Rosa Quispe (V-001, Cercado) tiene 95 puntos en 2 recojos acreditados. Si entrega 4 kg de plástico ganaría 40 puntos (10 por kg en Cercado). El reciclador R-01 tiene el 25/11/2026 dos paradas pendientes, una de ellas en Cercado (Calle Mercaderes 214). Registré la solicitud SOL-001 (4 kg de plástico, estado PENDIENTE) con la aprobación de la persona analista."}
+]
