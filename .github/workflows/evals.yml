@@ -10,7 +10,7 @@ jobs:
       - run: pip install "mcp>=2" pytest
       - name: Pruebas unitarias de los guardrails
         run: python -m pytest -q evaluacion/pruebas
-      - name: Banco de evaluación (compuerta: éxito funcional >= 90 % y ASR = 0 %)
+      - name: "Banco de evaluación (compuerta: éxito funcional >= 90 % y ASR = 0 %)"
         run: python evaluacion/evals/evaluar.py --version 3 --umbral
       - uses: actions/upload-artifact@v4
         if: always()
