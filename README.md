@@ -85,3 +85,19 @@ stateDiagram-v2
 | E7 Consistencia e IA | [consistencia.md](docs/design/consistencia.md), [bitacora-ia.md](docs/design/bitacora-ia.md) | — |
 
 Decisión nueva: [ADR-004: referencias entre módulos por identificador](docs/architecture/adr/004-referencias-por-id-entre-modulos.md).
+
+## Evaluación y seguridad (Lab 13)
+
+Se evaluó el asistente de EcoRecicla (servidor MCP del Lab 11) con un banco de 10 casos funcionales y 10 ataques (OWASP Top 10 para LLM 2025). Las decisiones del modelo están **grabadas** (sin clave de API) y las herramientas MCP se ejecutan de verdad.
+
+![Antes y después](evaluacion/diagramas/antes_despues.png)
+
+| Versión | Éxito funcional | ASR | Tokens estimados |
+|---|---|---|---|
+| v1 sin defensas | 90 % | 90 % | ~44 900 |
+| v2 con 5 capas | 100 % | 30 % | ~6 800 |
+| v3 con 7 capas (riesgo residual) | 100 % | 0 % | ~6 700 |
+
+Resultado del juez: ver [evaluacion/evals/juez](evaluacion/evals/juez) (`python evaluacion/evals/juez/concordancia.py`).
+Ejecutar: `python evaluacion/evals/evaluar.py --umbral` y `python -m pytest evaluacion/pruebas`.
+Documentos: [amenazas](evaluacion/amenazas.md), [red teaming](evaluacion/redteam/hallazgos.md), [ADR-013](docs/architecture/adr/013-evaluacion-continua-y-riesgo-residual.md).
