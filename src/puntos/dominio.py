@@ -26,3 +26,12 @@ class CuentaPuntos:
             return
         self.solicitudes_acreditadas.add(solicitud_id)
         self.saldo += puntos
+
+
+@dataclass(frozen=True)
+class Acreditacion:
+    """Entrega ya acreditada, como la ve Puntos: solo identificadores y valores primitivos (ADR-004)."""
+    solicitud_id: UUID
+    vecino_id: UUID
+    fecha: date
+    puntos: int
