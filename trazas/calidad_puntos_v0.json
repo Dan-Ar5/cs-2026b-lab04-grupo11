@@ -1,0 +1,42 @@
+{
+ "Dependencias aprobadas": {
+  "ok": false,
+  "detalle": "no aprobadas: pickle, puntos_helper",
+  "valor": null
+ },
+ "Arquitectura (ADR-004)": {
+  "ok": false,
+  "detalle": "importa recojos (ADR-004)",
+  "valor": null
+ },
+ "Pruebas (HU-02)": {
+  "ok": false,
+  "detalle": "0 pasan, 1 fallan",
+  "valor": 0
+ },
+ "Cobertura": {
+  "ok": false,
+  "detalle": "0 % (mínimo 85 %)",
+  "valor": 0.0
+ },
+ "Ruff (estilo y errores)": {
+  "ok": false,
+  "detalle": "3 hallazgo(s)",
+  "valor": 3
+ },
+ "Bandit (seguridad)": {
+  "ok": false,
+  "detalle": "B301 (MEDIUM), B307 (MEDIUM), B403 (LOW)",
+  "valor": 3
+ },
+ "Radon (complejidad)": {
+  "ok": true,
+  "detalle": "máximo B (CC=6)",
+  "valor": 6
+ },
+ "Secretos y datos personales": {
+  "ok": true,
+  "detalle": "0 posible(s) secreto(s), 0 posible(s) DNI",
+  "valor": null
+ }
+}

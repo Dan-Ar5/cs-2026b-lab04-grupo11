@@ -1,0 +1,15 @@
+# Biblioteca estándar usada en el proyecto, módulos propios de src/ y paquetes externos aprobados por el equipo
+dataclasses
+datetime
+decimal
+uuid
+typing
+collections
+pathlib
+re
+enum
+puntos
+recojos
+rutas
+distritos
+pytest
